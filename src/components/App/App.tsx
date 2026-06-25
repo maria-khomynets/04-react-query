@@ -33,8 +33,6 @@ export default function App() {
   });
 
   useEffect(() => {
-    console.log("data:", data);
-
     if (query && isSuccess && data?.results.length === 0) {
       toast.error("No movies found for your request.");
     }
